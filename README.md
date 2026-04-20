@@ -1,6 +1,6 @@
 # Contact Backend API
 
-This is a RESTful backend API for managing contacts with user authentication. Users can register using name,email and password, log in, and securely create, update, and delete their contacts.
+This is a RESTful backend API for managing contacts with user authentication. Users can register using name, email and password, log in, and securely create, update, and delete their contacts.
 
 ## Features
 - User registration and login
